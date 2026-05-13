@@ -92,7 +92,7 @@ open a machine terminal in your `Repos` folder:
 
 ```shell
 # Replace username with YOUR GitHub username.
-git clone https://github.com/username/datafun-01-foundations
+git clone https://github.com/parkslarryjr/datafun-01-foundations
 
 cd datafun-01-foundations
 code .
