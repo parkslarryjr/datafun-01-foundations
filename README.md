@@ -188,3 +188,5 @@ Press `Ctrl+c` (both keys together) or `Ctrl+Z` then `Enter` on Windows.
 ```
 
 ![VS Code - Running Commands](./docs/images/vscode_running_commands.png)
+## My Modification
+I copied the example file and made a small change. I added a range calculation and added "tenacity" to the helpful traits list. I ran the program and saw the changes in the output.
